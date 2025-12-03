@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e9eef0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  display: inline-block;
+  border-radius: 50px;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.card img {
+  display: flex;
+  width: 80px;
+  height: 600px;
+  object-fit: cover;
+  filter: brightness(0.9);
+  transition: .3s;
+}
+
+h2 {
+  font-size: 30px;
+  color: #fff;
+  opacity: 0;
+  transition: .3s ease;
+}
+
+.card-header {
+  position: absolute;
+  top: 530px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon img {
+  width: 30px;
+  height: 30px;
+}
+
+.card.active .pointing {
+  width: 800px;
+  height: 600px;
+}
+
+.card.active h2 {
+  opacity: 1;
+  transform: translateY(0);
+}
